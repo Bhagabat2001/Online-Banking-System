@@ -1,0 +1,126 @@
+
+<web-app xmlns="http://xmlns.jcp.org/xml/ns/javaee"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://xmlns.jcp.org/xml/ns/javaee
+         http://xmlns.jcp.org/xml/ns/javaee/web-app_3_1.xsd"
+         version="3.1">
+
+    <servlet>
+        <servlet-name>RegisterServlet</servlet-name>
+        <servlet-class>com.banking.RegisterServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>RegisterServlet</servlet-name>
+        <url-pattern>/RegisterServlet</url-pattern>
+    </servlet-mapping>
+    
+    
+    <servlet>
+        <servlet-name>LoginServlet</servlet-name>
+        <servlet-class>com.banking.LoginServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>LoginServlet</servlet-name>
+        <url-pattern>/LoginServlet</url-pattern>
+    </servlet-mapping>
+   
+   
+    <servlet>  
+        <servlet-name>DepositServlet</servlet-name>
+        <servlet-class>com.banking.DepositServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>DepositServlet</servlet-name>
+        <url-pattern>/DepositServlet</url-pattern>
+    </servlet-mapping>
+    
+    <servlet>
+        <servlet-name>WithdrawServlet</servlet-name>
+        <servlet-class>com.banking.WithdrawServlet</servlet-class>
+    </servlet>
+    <servlet-mapping>
+        <servlet-name>WithdrawServlet</servlet-name>
+        <url-pattern>/WithdrawServlet</url-pattern>
+    </servlet-mapping>
+    
+   <servlet>
+        <servlet-name>TransferServlet</servlet-name>
+        <servlet-class>com.banking.TransferServlet</servlet-class>
+   </servlet>
+   <servlet-mapping>
+        <servlet-name>TransferServlet</servlet-name>
+        <url-pattern>/TransferServlet</url-pattern>
+   </servlet-mapping>
+    
+    <servlet>
+       <servlet-name>TransactionHistoryServlet</servlet-name>
+       <servlet-class>com.banking.TransactionHistoryServlet</servlet-class>
+    </servlet>
+   <servlet-mapping>
+       <servlet-name>TransactionHistoryServlet</servlet-name>
+       <url-pattern>/transactions</url-pattern>
+   </servlet-mapping>
+   
+   <servlet>
+       <servlet-name>LogoutServlet</servlet-name>
+       <servlet-class>com.banking.LogoutServlet</servlet-class>
+   </servlet>
+   <servlet-mapping>
+       <servlet-name>LogoutServlet</servlet-name>
+       <url-pattern>/logout</url-pattern>
+   </servlet-mapping>
+   <servlet>
+   
+    <servlet-name>FixedDepositServlet</servlet-name>
+    <servlet-class>com.banking.FixedDepositServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>FixedDepositServlet</servlet-name>
+    <url-pattern>/FixedDepositServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>FDWithdrawalServlet</servlet-name>
+    <servlet-class>com.banking.FDWithdrawalServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>FDWithdrawalServlet</servlet-name>
+    <url-pattern>/FDWithdrawalServlet</url-pattern>
+</servlet-mapping>
+<servlet>
+    <servlet-name>ForgotPasswordServlet</servlet-name>
+    <servlet-class>com.banking.ForgotPasswordServlet</servlet-class>
+</servlet>
+
+<servlet-mapping>
+    <servlet-name>ForgotPasswordServlet</servlet-name>
+    <url-pattern>/forgot-password</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>VerifyOtpServlet</servlet-name>
+    <servlet-class>com.banking.VerifyOtpServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>VerifyOtpServlet</servlet-name>
+    <url-pattern>/VerifyOtpServlet</url-pattern>
+</servlet-mapping>
+
+<servlet>
+    <servlet-name>ResetPasswordServlet</servlet-name>
+    <servlet-class>com.banking.ResetPasswordServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>ResetPasswordServlet</servlet-name>
+    <url-pattern>/ResetPasswordServlet</url-pattern>
+</servlet-mapping>
+
+
+
+    <!-- Set home.jsp as default page -->
+    <welcome-file-list>
+        <welcome-file>home.jsp</welcome-file>
+    </welcome-file-list>
+
+</web-app>
